@@ -110,7 +110,7 @@ const updateData = {
 
  reponse = await compteAPI.updateAccount(updateData);
 });
-
+//ttest coomentaire
 When('je supprime le compte', async function () {
   reponse = await compteAPI.deleteAccount(testEmail,testPassword);
 });
