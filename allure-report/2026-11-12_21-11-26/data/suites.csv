@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"En tant q'utilisatuer je veux pouvoir ajouté des produits a mon panier","10547","Ajouter un produit depuis la page détails","","2026-11-12","passed","2026-11-12","","","",""
+"En tant q'utilisatuer je veux pouvoir ajouté des produits a mon panier","8663","Ajouter un produit depuis la page détails avec quantité","","2026-11-12","passed","2026-11-12","","","",""
+"En tant q'utilisatuer je veux pouvoir ajouté des produits a mon panier","5652","ajouter un produit depuis la liste","","2026-11-12","broken","2026-11-12","","","",""

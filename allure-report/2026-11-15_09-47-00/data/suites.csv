@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"en tant qu'utilisateur enregistré je souhaite me connecter sur l'application ck","4718","connexion avec des identifiants invalides","","2026-11-15","passed","2026-11-15","","","",""
+"en tant qu'utilisateur enregistré je souhaite me connecter sur l'application ck","9004","connexion avec des identifiants invalides","","2026-11-15","broken","2026-11-15","","","",""
+"en tant qu'utilisateur enregistré je souhaite me connecter sur l'application ck","5275","connexion avec des identifiants valides","","2026-11-15","passed","2026-11-15","","","",""

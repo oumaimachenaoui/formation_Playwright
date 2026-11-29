@@ -1,0 +1,359 @@
+[
+  {
+    "description": "  En tant que nouvel utilisateur, je veux accéder au formulaire de création de compte",
+    "elements": [
+      {
+        "description": "",
+        "id": "inscription-utilisateur;créer-un-compte-utilisateur",
+        "keyword": "Scenario",
+        "line": 5,
+        "name": "Créer un compte utilisateur",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 261782299
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 5456599
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1830844400
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "je suis sur la page d'inscription",
+            "match": {
+              "location": "src\\steps\\ui\\registerSteps.ts:6"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 72995399
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "je saisis mon nom et une adresse email unique",
+            "match": {
+              "location": "src\\steps\\ui\\registerSteps.ts:10"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2320988199
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "je valide le formulaire d'inscription",
+            "match": {
+              "location": "src\\steps\\ui\\registerSteps.ts:21"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 116205900
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "le formulaire des informations du compte est affiché",
+            "match": {
+              "location": "src\\steps\\ui\\registerSteps.ts:33"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 444873999
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 10,
+            "name": "je complète le formulaire des informations du compte",
+            "match": {
+              "location": "src\\steps\\ui\\registerSteps.ts:37"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1129189500
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "je crée le compte",
+            "match": {
+              "location": "src\\steps\\ui\\registerSteps.ts:62"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 104084299
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "la confirmation de création du compte est affichée",
+            "match": {
+              "location": "src\\steps\\ui\\registerSteps.ts:66"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 266411299
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@register",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "inscription-utilisateur;refuser-une-inscription-avec-un-email-invalide",
+        "keyword": "Scenario Outline",
+        "line": 23,
+        "name": "Refuser une inscription avec un email invalide",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 305932799
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 3315099
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1736449099
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 15,
+            "name": "je suis sur la page d'inscription",
+            "match": {
+              "location": "src\\steps\\ui\\registerSteps.ts:6"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 38580700
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "je saisis le nom \"Utilisateur test\" et l'email \"adresse-invalide\"",
+            "match": {
+              "location": "src\\steps\\ui\\registerSteps.ts:16"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1481524499
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "je valide le formulaire d'inscription",
+            "match": {
+              "location": "src\\steps\\ui\\registerSteps.ts:21"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 43568300
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 18,
+            "name": "l'email d'inscription est invalide",
+            "match": {
+              "location": "src\\steps\\ui\\registerSteps.ts:25"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 11020200
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 19,
+            "name": "je reste sur la page d'inscription",
+            "match": {
+              "location": "src\\steps\\ui\\registerSteps.ts:29"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 561811999
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@register",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "inscription-utilisateur;refuser-une-inscription-avec-un-email-invalide",
+        "keyword": "Scenario Outline",
+        "line": 24,
+        "name": "Refuser une inscription avec un email invalide",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 280182799
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 4247300
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1882231200
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 15,
+            "name": "je suis sur la page d'inscription",
+            "match": {
+              "location": "src\\steps\\ui\\registerSteps.ts:6"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 28185500
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "je saisis le nom \"Utilisateur test\" et l'email \"utilisateur@\"",
+            "match": {
+              "location": "src\\steps\\ui\\registerSteps.ts:16"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2086637900
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "je valide le formulaire d'inscription",
+            "match": {
+              "location": "src\\steps\\ui\\registerSteps.ts:21"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 38055599
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 18,
+            "name": "l'email d'inscription est invalide",
+            "match": {
+              "location": "src\\steps\\ui\\registerSteps.ts:25"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 4793600
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 19,
+            "name": "je reste sur la page d'inscription",
+            "match": {
+              "location": "src\\steps\\ui\\registerSteps.ts:29"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 408183900
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@register",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "inscription-utilisateur",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "Inscription utilisateur",
+    "tags": [
+      {
+        "name": "@register",
+        "line": 1
+      }
+    ],
+    "uri": "src\\features\\ui\\register.feature"
+  }
+]

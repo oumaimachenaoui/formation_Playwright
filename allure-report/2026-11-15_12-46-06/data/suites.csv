@@ -1,0 +1,2 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"en tant que testeur automaticien je veux valider les operations CRUD via api","2080","créer un vouveau compte utilisateur","","2026-11-15","passed","2026-11-15","","","",""

@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"en tant que testeur automaticien je veux valider les operations CRUD via api","1037","recuperer les details d'un compte existant","","2026-11-21","skipped","2026-11-21","","","",""
+"en tant que testeur automaticien je veux valider les operations CRUD via api","3030","créer un vouveau compte utilisateur","","2026-11-21","passed","2026-11-21","","","",""

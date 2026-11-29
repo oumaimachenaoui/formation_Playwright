@@ -1,0 +1,6 @@
+payment: 
+cardName : "oumayma"
+cardNumber: "123456"
+cvc: "123"
+expiryMonth: "12"
+expiryYear: "28"

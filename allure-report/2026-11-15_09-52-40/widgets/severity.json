@@ -1,0 +1,1 @@
+[{"uid":"22288e92170e4fbb","name":"connexion avec des identifiants invalides","time":{"start":1794732749468,"stop":1794732753008,"duration":3540},"status":"passed","severity":"normal"},{"uid":"5ec42f0938c7997b","name":"connexion avec des identifiants invalides","time":{"start":1794732740064,"stop":1794732749449,"duration":9385},"status":"broken","severity":"normal"}]
