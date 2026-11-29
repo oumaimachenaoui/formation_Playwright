@@ -12,6 +12,7 @@ Given  : l'API automation est disponible
  When je cree un compte avec avec les donnees generes
  Then le code de reponse devrait etre 201
  And le message de reponse devrait contenir "User created!"
+ 
 
 
  @read

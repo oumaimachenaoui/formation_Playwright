@@ -1,6 +1,11 @@
 #nom du workflow
 name: BDD playwright tests
 
+permissions:
+  contents: read
+  id-token: write
+  pages: write
+
 on:
   push:
     branches: [ "main" ]
